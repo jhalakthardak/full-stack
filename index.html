@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Jhalak Choudhary – Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#home">Jhalak Choudhary</a>
+
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#qualification">Qualification</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO / HOME -->
+<link href="style.css" rel="stylesheet">
+   <section id="welcome-heading" style="text-align:center; padding: 80px 0;">
+    <h2 style="font-size: 80px; font-weight: 600; color:#4a2c2a;">
+        Welcome to My Portfolio
+    </h2>
+</section>
+  <section id="home">
+    <div class="photo-container">
+      <img src="photo.portfolio.jpg" alt="My Photo" class="profile-img"> 
+    </div>
+    <h1>Hi, I am Jhalak Choudhary</h1>
+    <p class="sub-heading">MCA (AI & ML) Student</p>
+
+    <button class="btn-primary" onclick="scrollToSection('projects')">View Projects</button>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2 class="section-title">About Me</h2>
+    <p>
+      I am an enthusiastic MCA student specializing in Artificial Intelligence and Machine Learning. 
+      With a positive attitude and strong determination, I enjoy building simple applications that solve 
+      real-world problems. I love organizing data, planning projects, and understanding user needs.
+    </p>
+
+    <h3>Interests</h3>
+    <ul style="list-style-type: square;">
+      <li>Technology & Innovation</li>
+      <li>data management and organizing information</li>
+      <li>Editing / Content Creation</li>
+    </ul>
+
+    <h3>Expertise</h3>
+    <ul style="list-style-type: square;">
+      <li>Basic project planning & implementation</li>
+      <li>Understanding user needs & designing usability</li>
+      <li>CRUD operations</li>
+    </ul>
+
+    <h3>Career Goals</h3>
+    <p>
+      For long term carrer goals I want to secure postion in a reputable company as a developer and continue learning new technologies.
+    </p>
+
+    <h3>Key Skills</h3>
+    <span class="tag">Problem Solving</span>
+    <span class="tag">Management</span>
+    <span class="tag">Teamwork</span>
+    <span class="tag">Editing</span>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <h2 class="section-title">Skills & Tools</h2>
+
+    <div class="skills-grid">
+      <div>
+        <h3>Programming Languages</h3>
+        <span class="tag">Python</span>
+        <span class="tag">Java</span>
+        <span class="tag">C</span>
+        <span class="tag">C++</span>
+        <span class="tag">SQL</span>
+      </div>
+
+      <div>
+        <h3>Frameworks & Libraries</h3>
+        <span class="tag">TensorFlow</span>
+        <span class="tag">Flask</span>
+        <span class="tag">Pandas</span>
+        <span class="tag">NumPy</span>
+      </div>
+
+      <div>
+        <h3>Tools & Technologies</h3>
+        <span class="tag">Git/GitHub</span>
+        <span class="tag">Excel</span>
+        <span class="tag">Firebase</span>
+        <span class="tag">Android Studio</span>
+      </div>
+
+      <div>
+        <h3>Soft Skills</h3>
+        <span class="tag">Communication</span>
+        <span class="tag">Video Editing</span>
+        <span class="tag">Time Management</span>
+        <span class="tag">Team Collaboration</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIAL CARDS (UPDATED: LeetCode, Resume, GitHub) -->
+  <section class="section">
+    <h2 class="section-title">Profiles</h2>
+
+    <div id="cards">
+      <div class="card">
+        <div class="card_content">
+          <i class="fa-solid fa-code"></i>
+          <h2>LeetCode</h2>
+          <p>Profile</p>
+          <a href="https://leetcode.com/u/Jhalak_thardak/" target="_blank">Visit</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card_content">
+          <i class="fa-solid fa-file"></i>
+          <h2>Resume</h2>
+          <p>Download CV</p>
+          <a href="https://drive.google.com/file/d/1ghtq6uFZh3UHMsYT8rLOX0m37tm2HlE-/view?usp=drivesdk" download="">Download</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card_content">
+          <i class="fa-brands fa-github"></i>
+          <h2>GitHub</h2>
+          <p>Projects</p>
+          <a href="https://github.com/jhalakthardak" target="_blank">Visit</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="project-card">
+      <h3>Attendance Tracker</h3>
+      <p><strong>Role:</strong> Developer</p>
+      <p><strong>Tools:</strong> Python,JSON</p>
+      <p><strong>Description:</strong>Developed an application to manage and track attendance efficiently for students.
+      The system automates record-keeping and provides clear attendance summaries.</p>
+      <p><strong>Key Features:</strong>
+      <ul style="list-style-type: circle;">
+        <li>Add, update, delete attendance</li>
+        <li>Daily & monthly reports</li>
+        <li>User-friendly dashboard for quick overview</li>
+        <li>Input validation</li>
+      </ul>
+      </p>
+
+      <p><strong>What I Learned:</strong>
+        <ul style="list-style-type: circle;">
+        <li>Data handling</li>
+        <li>Basic CRUD operations</li>
+        <li>Structuring data</li>
+      </ul>
+      </p>
+     
+
+      <a class="tag" href="https://github.com/jhalakthardak/project">GitHub</a>
+    </div>
+
+    <div class="project-card">
+      <h3>Contact Manager</h3>
+      <p><strong>Role:</strong> Developer</p>
+      <p><strong>Tools:</strong> Python,MySQL</p>
+       <p><strong>Description:</strong>Built an application to store and manage personal or business contacts.
+      The system makes it easy to organize contact information and retrieve it quickly.</p>
+      <p><strong>Key Features:</strong>
+      <ul style="list-style-type: circle;">
+        <li>Add, edit, delete contacts</li>
+        <li>Organized view with sorting & filtering</li>
+        <li>Secure data storage using MySQL</li>
+        <li>Clean and simple interface</li>
+      </ul>
+
+      <p><strong>What I Learned:</strong>
+        <ul style="list-style-type: circle;">
+        <li>Data validation</li>
+        <li>Designing User-friendlyforms</li>
+        <li>Using database for structured storage</li>
+      </ul>
+      </p>
+
+      <a class="tag" href="https://github.com/jhalakthardak/project">GitHub</a>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements" class="section">
+    <h2 class="section-title">Achievements</h2>
+    <ul style="list-style-type: square;">
+      <li>Completed projects like Attendance Tracker & Contact Manager</li>
+      <li>Certified in DSA & Machine Learning</li>
+      <li>Helped classmates in debugging</li>
+      <li>Strong teamwork & collaboration skills</li>
+    </ul>
+  </section>
+
+<!--QUALIFICATION-->
+ <section id="qualifications" class="section">
+    <h2 class="section-title">Qualification</h2>
+    <ul style="list-style-type: square;">
+      <li>BSC computer science from kurukshetra university</li>
+      <li>MCA(AI & ML) persuing</li>
+      <li>IELTS trainer for 1 year</li>
+    </ul>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <h2 class="section-title">Contact</h2>
+
+    <p><strong>Email:</strong> choudharyjhalak57@gmail.com</p>
+    <p><strong>Phone:</strong> +91 9050724507</p>
+
+
+  <!-- FOOTER -->
+<footer style="text-align: center; bottom: 0; width: 100%;">
+  <p>&copy; 2025 jhalak choudhary| 
+  </p>
+</footer>
+
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
+
